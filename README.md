@@ -68,11 +68,11 @@ https://developers.google.com/earth-engine/guides/quickstart_python
 https://developers.google.com/earth-engine/guides/access
 
 
+
 After completing the setup, you can initialize the Earth Engine API in a Jupyter Notebook:
 
 import ee
 ee.Authenticate()
-
 ee.Initialize(project='YOUR_PROJECT_ID')
 
 Replace YOUR_PROJECT_ID with the ID of your registered Google Cloud project.
