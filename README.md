@@ -41,7 +41,7 @@ This project uses couple of geospatial datasets available at GEE. These are:
 ## Requirements
 
 The notebooks use Python and Google Earth Engine. 
-1. It is necessarry to install earthengine.api and create an account with aproject at Google Earth Engine. 
+1. It is necessarry to install earthengine.api and create an account with a project at Google Earth Engine. 
 2. To properly run the notebooks it is necesarry to create an environment with:
 - ee
 - geemap
@@ -50,17 +50,37 @@ The notebooks use Python and Google Earth Engine.
 - numpy
 - colormaps
 
-All dependencies and requirements are listed in requirements.txt.
+
 ## Installation and Setup
 
-1. Clone or download this repository.
-2. Create and activate a Python environment.
-3. Install the required dependencies:
-    pip install -r requirements.txt
-4. In each notebook replace 'project_name'  with your Google Cloud project ID configured for Earth Engine.
-5. Open the notebooks in JupyterLab or another compatible Jupyter environment.
+To install the Google Earth Engine Python API (earthengine-api) and configure a Google Cloud project for Earth Engine access, follow the official Google documentation:
+
+Python Installation
+https://developers.google.com/earth-engine/guides/python_install
+
+Authentication and Initialization
+https://developers.google.com/earth-engine/guides/auth
+
+Get Started with Earth Engine for Python
+https://developers.google.com/earth-engine/guides/quickstart_python
+
+Earth Engine Access
+https://developers.google.com/earth-engine/guides/access
+
+After completing the setup, you can initialize the Earth Engine API in a Jupyter Notebook:
+
+import ee
+
+ee.Authenticate()
+ee.Initialize(project='YOUR_PROJECT_ID')
+
+Replace YOUR_PROJECT_ID with the ID of your registered Google Cloud project.
+
+
 
 ## Notebooks and Usage
+Open the notebooks in JupyterLab or another compatible Jupyter environment.
+In each notebook replace 'project_name'  with your Google Cloud project ID configured for Earth Engine.
 
 ### 1. Simple CYGNSS Visualization
 
