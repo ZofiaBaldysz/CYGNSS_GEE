@@ -55,16 +55,16 @@ The notebooks use Python and Google Earth Engine.
 
 To install the Google Earth Engine Python API (earthengine-api) and configure a Google Cloud project for Earth Engine access, follow the official Google documentation:
 
--Python Installation
+- Python Installation
 https://developers.google.com/earth-engine/guides/python_install
 
--Authentication and Initialization
+- Authentication and Initialization
 https://developers.google.com/earth-engine/guides/auth
 
--Get Started with Earth Engine for Python
+- Get Started with Earth Engine for Python
 https://developers.google.com/earth-engine/guides/quickstart_python
 
--Earth Engine Access
+- Earth Engine Access
 https://developers.google.com/earth-engine/guides/access
 
 
@@ -72,6 +72,7 @@ After completing the setup, you can initialize the Earth Engine API in a Jupyter
 
 import ee
 ee.Authenticate()
+
 ee.Initialize(project='YOUR_PROJECT_ID')
 
 Replace YOUR_PROJECT_ID with the ID of your registered Google Cloud project.
