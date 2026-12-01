@@ -156,7 +156,7 @@ Paper citation:
 
 ## Contact
 
-For questions or suggestions, please ...
+For questions or suggestions you can contact me directly zofia.baldysz@gmail.com
 
 
 
