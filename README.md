@@ -14,7 +14,6 @@ This project will help you to start wotk with CYGNSS data in GEE environment. Th
 - Generate maps, plots, and summary statistics to support data interpretation.
 - Provide reusable Jupyter notebooks for geospatial analysis and research.
 
-## Data Sources
 
 # CYGNSS
 The UCAR/CU CYGNSS v3.2 inundation maps provide estimates of fractional surface water extent derived from NASA’s Cyclone Global Navigation Satellite System (CYGNSS). The temporal range of UCAR/CU CYGNSS v3.2 data is 1 August 2018 to 31 December 2025, and each corresponding daily file contains five distinct variables: 
