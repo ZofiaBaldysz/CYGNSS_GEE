@@ -152,6 +152,7 @@ This preprocessing procedure is implemented by the 'mask_inundation(image)' and 
 If you use this repository in research, please cite the repository and the original CYGNSS and comparison-dataset publications.
 
 Repository citation: https://dataportal.igf.edu.pl/dataset/ucar-cu-cygnss-v3-2 (10.25171/InstGeoph_PAS_IGData_atmo-2026-023)
+
 Paper citation: Baldysz, Z., Baranowski, D. B., Flatau, P. J., Flatau, M. K., & Chew, C. (2025). Detecting localized floods in tropical regions with CYGNSS SmallSat constellation: A proof of concept from the Maritime Continent. Geophysical Research Letters, 52, e2025GL118111. https://doi.org/10.1029/2025GL118111
 
 ## Contact
