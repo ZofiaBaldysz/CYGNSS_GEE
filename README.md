@@ -1,4 +1,6 @@
-# UCAR/CU CYGNSS v3.2 Data Analysis in Google Earth Engine
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24830910.svg)](https://doi.org/10.5281/zenodo.24830910)
+
+# Python Notebooks for Working with UCAR/CU CYGNSS v3.2 Data in Google Earth Engine
 
 ## Overview
 This repository contains a collection of Jupyter notebooks for visualizing, analyzing, and comparing CYGNSS data with other geospatial datasets available through Google Earth Engine (GEE).
